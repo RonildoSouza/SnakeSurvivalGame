@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+	</PropertyGroup>
+	<PropertyGroup>
+		<Authors>Ronildo Souza</Authors>
+		<PackageTags>monogame,ecs,csharp</PackageTags>
+		<RepositoryUrl>https://github.com/RonildoSouza/SnakeSurvivalGame</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/RonildoSouza/SnakeSurvivalGame</PackageProjectUrl>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<FileVersion>2.0.0</FileVersion>
+	</PropertyGroup>
+	<ItemGroup>
+	  <None Include="..\..\README.md">
+	    <Pack>True</Pack>
+	    <PackagePath>\</PackagePath>
+	  </None>
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="MonoGame.Framework.Native" Version="3.8.7-preview.1">
+			<PrivateAssets>All</PrivateAssets>
+		</PackageReference>
+		<PackageReference Include="Myra" Version="1.6.8" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\Curupira2D\src\Curupira2D.AI\Curupira2D.AI.csproj" />
+		<ProjectReference Include="..\..\..\Curupira2D\src\Curupira2D.GameComponents\Curupira2D.GameComponents.csproj" />
+		<ProjectReference Include="..\..\..\Curupira2D\src\Curupira2D\Curupira2D.csproj" />
+	</ItemGroup>
+</Project>
