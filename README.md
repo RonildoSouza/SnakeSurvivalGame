@@ -12,9 +12,8 @@ The game contains 10 levels and you move to the next level by accumulating 1000 
 - Myra
 - Curupira2D
 
-## Screenshots
+## Supported Platforms
 
-|                                        |        |                   |
-|:--------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|
-| <img src="./docs/000.png" width="300"/> | <img src="./docs/001.png" width="300"/> | <img src="./docs/002.png" width="300"/> |
-|   <img src="./docs/003.png" width="300"/>   |   <img src="./docs/999.png" width="300"/>   |                      ***                     |
+| DESKTOP                                       | WEB       |
+|:--------------------------------------------:|:--------------------------------------------:|
+| <img src="./docs/desktop.png" width="300"/> | <img src="./docs/web.png" width="300"/> |
