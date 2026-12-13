@@ -73,9 +73,16 @@ namespace SnakeSurvivalGame.Shared.Infrastructure
     /// <summary>
     /// Models the ranking of a player in the game
     /// </summary>
-    /// <param name="PlayerName">The name of the player</param>
-    /// <param name="PlayerScore">The score of the player</param>
-    internal sealed record Ranking(string PlayerName, int PlayerScore) { }
+    /// <param name="playerName">The name of the player</param>
+    /// <param name="playerScore">The score of the player</param>
+    internal sealed class Ranking(string playerName, int playerScore)
+    {
+        [JsonPropertyName("playerName")]
+        public string PlayerName { get; } = playerName;
+
+        [JsonPropertyName("playerScore")]
+        public int PlayerScore { get; } = playerScore;
+    }
 
     /// <summary>
     /// Json serialization context for the RankingService, used to optimize serialization and deserialization of the Ranking list.
