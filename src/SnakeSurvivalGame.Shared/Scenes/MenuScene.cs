@@ -1,5 +1,6 @@
 ﻿using Curupira2D.ECS;
 using Microsoft.Xna.Framework;
+using MonoGame.Framework.Utilities;
 using Myra.Graphics2D.Brushes;
 using Myra.Graphics2D.TextureAtlases;
 using Myra.Graphics2D.UI;
@@ -38,6 +39,9 @@ namespace SnakeSurvivalGame.Shared.Scenes
                 ("License", () => { ShowLicenseDialog(); }),
                 ("Quit", () =>{ this.ShowQuitConfirmDialog(noAction: null, desktop: _desktop); }),
             };
+
+            if (PlatformInfo.MonoGamePlatform == MonoGamePlatform.WebGL)
+                options.RemoveAll(o => o.Item1 == "Quit");
 
             _desktop.Root = this.MenuOptionsBuilder("Snake Survival Game", options, Color.Transparent);
         }

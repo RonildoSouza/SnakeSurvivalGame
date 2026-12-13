@@ -1,21 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.13.12503.80 stable
+VisualStudioVersion = 18.13.12503.80
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Curupira2D", "Curupira2D", "{E51AD608-4A7E-4701-AFCB-AD89FD60FE64}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Curupira2D", "..\..\Curupira2D\src\Curupira2D\Curupira2D.csproj", "{CDF8AED5-467C-7E26-5EEA-F346101F076A}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Curupira2D.GameComponents", "..\..\Curupira2D\src\Curupira2D.GameComponents\Curupira2D.GameComponents.csproj", "{564FE31E-49F5-0A52-3CB6-6C71F2F5A201}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Curupira2D.AI", "..\..\Curupira2D\src\Curupira2D.AI\Curupira2D.AI.csproj", "{79CE1BFB-A826-62B6-7424-A2B09BB3EE23}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SnakeSurvivalGame.Shared", "SnakeSurvivalGame.Shared\SnakeSurvivalGame.Shared.csproj", "{6726E468-D467-4776-A3DE-E7E4DC53CF90}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SnakeSurvivalGame.ContentBuilder", "SnakeSurvivalGame.ContentBuilder\SnakeSurvivalGame.ContentBuilder.csproj", "{4A979D13-09D4-4E3E-93C5-12CB7424E9E8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SnakeSurvivalGame.Desktop", "SnakeSurvivalGame.Desktop\SnakeSurvivalGame.Desktop.csproj", "{A8030DD5-8CEB-41B9-866F-5F918E4D8873}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SnakeSurvivalGame.Web", "SnakeSurvivalGame.Web\SnakeSurvivalGame.Web.csproj", "{8079CECC-BA70-42C8-B59C-E74043A6D822}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -23,18 +17,6 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{CDF8AED5-467C-7E26-5EEA-F346101F076A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{CDF8AED5-467C-7E26-5EEA-F346101F076A}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{CDF8AED5-467C-7E26-5EEA-F346101F076A}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{CDF8AED5-467C-7E26-5EEA-F346101F076A}.Release|Any CPU.Build.0 = Release|Any CPU
-		{564FE31E-49F5-0A52-3CB6-6C71F2F5A201}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{564FE31E-49F5-0A52-3CB6-6C71F2F5A201}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{564FE31E-49F5-0A52-3CB6-6C71F2F5A201}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{564FE31E-49F5-0A52-3CB6-6C71F2F5A201}.Release|Any CPU.Build.0 = Release|Any CPU
-		{79CE1BFB-A826-62B6-7424-A2B09BB3EE23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{79CE1BFB-A826-62B6-7424-A2B09BB3EE23}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{79CE1BFB-A826-62B6-7424-A2B09BB3EE23}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{79CE1BFB-A826-62B6-7424-A2B09BB3EE23}.Release|Any CPU.Build.0 = Release|Any CPU
 		{6726E468-D467-4776-A3DE-E7E4DC53CF90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{6726E468-D467-4776-A3DE-E7E4DC53CF90}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6726E468-D467-4776-A3DE-E7E4DC53CF90}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -47,14 +29,13 @@ Global
 		{A8030DD5-8CEB-41B9-866F-5F918E4D8873}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A8030DD5-8CEB-41B9-866F-5F918E4D8873}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A8030DD5-8CEB-41B9-866F-5F918E4D8873}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8079CECC-BA70-42C8-B59C-E74043A6D822}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8079CECC-BA70-42C8-B59C-E74043A6D822}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8079CECC-BA70-42C8-B59C-E74043A6D822}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8079CECC-BA70-42C8-B59C-E74043A6D822}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
-	EndGlobalSection
-	GlobalSection(NestedProjects) = preSolution
-		{CDF8AED5-467C-7E26-5EEA-F346101F076A} = {E51AD608-4A7E-4701-AFCB-AD89FD60FE64}
-		{564FE31E-49F5-0A52-3CB6-6C71F2F5A201} = {E51AD608-4A7E-4701-AFCB-AD89FD60FE64}
-		{79CE1BFB-A826-62B6-7424-A2B09BB3EE23} = {E51AD608-4A7E-4701-AFCB-AD89FD60FE64}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {A20996FA-A358-4D63-AC8C-86EFB7E2A477}

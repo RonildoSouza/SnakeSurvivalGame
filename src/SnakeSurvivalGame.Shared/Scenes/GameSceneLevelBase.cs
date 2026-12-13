@@ -3,6 +3,7 @@ using Curupira2D.ECS.Components.Drawables;
 using Curupira2D.Extensions;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Input;
+using MonoGame.Framework.Utilities;
 using Myra.Graphics2D.UI;
 using SnakeSurvivalGame.Shared.Helpers;
 using SnakeSurvivalGame.Shared.Systems;
@@ -62,6 +63,9 @@ namespace SnakeSurvivalGame.Shared.Scenes
                 ("Menu", () => { this.ShowMenuConfirmDialog(_desktop); }),
                 ("Quit", () => { this.ShowQuitConfirmDialog(noAction: null, desktop: _desktop); }),
             };
+
+            if (PlatformInfo.MonoGamePlatform == MonoGamePlatform.WebGL)
+                options.RemoveAll(o => o.Item1 == "Quit");
 
             var menuOptions = this.MenuOptionsBuilder("Paused", options, Color.Gray * 0.8f);
             menuOptions.Visible = false;
